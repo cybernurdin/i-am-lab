@@ -15,6 +15,9 @@ The submission is primarily documentation and evidence rather than source code. 
 
 ```text
 .
+|-- assets/
+|   |-- report-evidence/
+|   `-- screenshots-evidence/
 |-- Linux_IAM_Lab_1_to_12_Report.pdf
 |-- screenshots.pdf
 `-- README.md
@@ -28,8 +31,68 @@ The submission is primarily documentation and evidence rather than source code. 
 - `screenshots.pdf`  
   Supporting visual evidence captured from the lab environment. Some screenshots are composite views of multiple related steps.
 
+- `assets/report-evidence/`  
+  Cropped PNG evidence pages extracted from the main lab report PDF.
+
+- `assets/screenshots-evidence/`  
+  Cropped PNG pages extracted from `screenshots.pdf` so they can render directly inside this README.
+
 - `README.md`  
   This guide, intended to help a reviewer quickly understand the structure and content of the submission.
+
+## Visual Evidence Gallery
+
+The images below were extracted from the original PDF files and saved as PNGs so they can be viewed directly inside this README. Blank pages and non-image-only pages were omitted from the extracted gallery.
+
+### Extracted from `Linux_IAM_Lab_1_to_12_Report.pdf`
+
+<details open>
+<summary><strong>Report Evidence Pages</strong></summary>
+
+<p><strong>Report page 4</strong></p>
+<p><img src="assets/report-evidence/linux-iam-lab-1-to-12-report-page-04.png" alt="Extracted evidence from report page 4" width="900"></p>
+
+<p><strong>Report page 6</strong></p>
+<p><img src="assets/report-evidence/linux-iam-lab-1-to-12-report-page-06.png" alt="Extracted evidence from report page 6" width="900"></p>
+
+<p><strong>Report page 7</strong></p>
+<p><img src="assets/report-evidence/linux-iam-lab-1-to-12-report-page-07.png" alt="Extracted evidence from report page 7" width="900"></p>
+
+<p><strong>Report page 9</strong></p>
+<p><img src="assets/report-evidence/linux-iam-lab-1-to-12-report-page-09.png" alt="Extracted evidence from report page 9" width="900"></p>
+
+<p><strong>Report page 13</strong></p>
+<p><img src="assets/report-evidence/linux-iam-lab-1-to-12-report-page-13.png" alt="Extracted evidence from report page 13" width="900"></p>
+
+<p><strong>Report page 14</strong></p>
+<p><img src="assets/report-evidence/linux-iam-lab-1-to-12-report-page-14.png" alt="Extracted evidence from report page 14" width="900"></p>
+
+<p><strong>Report page 19</strong></p>
+<p><img src="assets/report-evidence/linux-iam-lab-1-to-12-report-page-19.png" alt="Extracted evidence from report page 19" width="900"></p>
+
+<p><strong>Report page 21</strong></p>
+<p><img src="assets/report-evidence/linux-iam-lab-1-to-12-report-page-21.png" alt="Extracted evidence from report page 21" width="900"></p>
+
+</details>
+
+### Extracted from `screenshots.pdf`
+
+<details open>
+<summary><strong>Screenshots PDF Pages</strong></summary>
+
+<p><strong>Screenshots page 2</strong></p>
+<p><img src="assets/screenshots-evidence/screenshots-page-02.png" alt="Extracted screenshots page 2" width="900"></p>
+
+<p><strong>Screenshots page 3</strong></p>
+<p><img src="assets/screenshots-evidence/screenshots-page-03.png" alt="Extracted screenshots page 3" width="900"></p>
+
+<p><strong>Screenshots page 4</strong></p>
+<p><img src="assets/screenshots-evidence/screenshots-page-04.png" alt="Extracted screenshots page 4" width="900"></p>
+
+<p><strong>Screenshots page 5</strong></p>
+<p><img src="assets/screenshots-evidence/screenshots-page-05.png" alt="Extracted screenshots page 5" width="900"></p>
+
+</details>
 
 ## Overview
 
