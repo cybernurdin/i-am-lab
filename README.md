@@ -309,3 +309,4 @@ This repository can be described as:
 ## Conclusion
 
 This lab package covers the foundational building blocks of Linux IAM practice: delegated privilege, authentication hardening, password policy, account management, privileged-file auditing, file protection, controlled collaboration, and mandatory access control. Even where exact distribution-specific reproduction was not possible, the report preserves the intended commands, observations, and reasoning in a clear and academically honest way.
+<!--  -->
