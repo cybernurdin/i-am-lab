@@ -7,7 +7,6 @@ The submission is primarily documentation and evidence rather than source code. 
 ## Submission Information
 
 - **Student:** KEWANAGANG MUHAMMED NURDIN
-- **Matricule:** UBA25EP109
 - **Course:** Identity and Access Management
 - **Lecturer:** Prof. Tchakounte Franklin
 
